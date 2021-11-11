@@ -1,0 +1,16 @@
+{
+  "name": "金牌店长的带教技巧",
+  "description": "【金牌店长的心灵钥匙——带好人】第二节",
+  "version": "5.0.2",
+  "main": "main",
+  "input": "src",
+  "output": "out",
+  "schema": {
+    "url": "https://surfer-modelling.cleword.cn/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://surfer.cleword.cn/#/system"
+  },
+  "cover": "https://static.cleword.cn/uploads/5d4746d7/iUNF-x2Nir5rpsz_4GzLi.webp.png"
+}
