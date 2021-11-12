@@ -7,6 +7,7 @@ $schema: Slideshow
 
 幻灯片:
   标题: 知识回顾
+  背景颜色: 白
   
   脚标: true
 
