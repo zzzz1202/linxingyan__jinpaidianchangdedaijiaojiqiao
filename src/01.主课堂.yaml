@@ -133,15 +133,17 @@ $schema: Dialog
           - |
             带教的期限：
 
-            **训练是一个持续进行且永不停止的现在进行式**
-
+            **训练是一个持续进行且永不停止的现在进行式。。**
+    - 发言:
+        谁: 大乾
+        说:
+          - 听老师这么一说，发现带教还是有很多好处的，之前都不太重视。
     
-    - 图片:
-        地址: https://static.cleword.cn/uploads/162cc699/7dT9sOtne8-OB07nd6lID.webp.png
+  
     - 发言:
         谁: 李泉老师
         说:
-          - 每一步拆解下来就是：
+          - 是的，关于训练的好处我也帮大家梳理出来啦👇
     - 图片:
         地址: https://static.cleword.cn/uploads/162cc699/kAwlerk2PWw2Y5Nl4xnkL.webp.png      
     - 引用:
