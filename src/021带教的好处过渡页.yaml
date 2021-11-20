@@ -1,0 +1,11 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: 带教的好处
+  脚标: true  # 可以显示脚标  #可省略
+  背景颜色: 白 # 默认为灰色背景可以将其设置为白色背景  #可省略
+  
+  内容:
+    
+   
+    - 图片: https://static.cleword.cn/uploads/3ad89a35/Gs_nvewFmHh3i8SerRzda.webp.png
