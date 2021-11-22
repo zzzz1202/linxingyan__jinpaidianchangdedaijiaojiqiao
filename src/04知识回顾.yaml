@@ -72,7 +72,19 @@ $schema: Slideshow
 
 
 
-
+              - 专家
+              
+              
+              -  典范
+              
+              
+              
+              - 导师
+              
+              
+              
+              
+              -  教练
 
 
             5、带教实践之：如何开会
@@ -101,7 +113,21 @@ $schema: Slideshow
       - 布局:
             可视宽度: 小
       - 图片:
-          路径: https://static.cleword.cn/uploads/3ad89a35/Iycdu5pzbVB2IS2T9FCDb.webp.jpg
+          路径: https://static.cleword.cn/uploads/162cc699/lG8bbFrR5wscEQvgq5odm.webp.png
           对齐: 居中
           尺寸: 7
-
+    
+    - 故事:
+      - 布局:
+            可视宽度: 小
+      - 图片:
+          路径: https://static.cleword.cn/uploads/162cc699/2dII_FTv8mDj-_481F8Hd.webp.png
+          对齐: 居中
+          尺寸: 7  
+    - 故事:
+      - 布局:
+            可视宽度: 小
+      - 图片:
+          路径: https://static.cleword.cn/uploads/162cc699/SAKcb18NQZd9XFZUaoqjX.webp.png
+          对齐: 居中
+          尺寸: 7  

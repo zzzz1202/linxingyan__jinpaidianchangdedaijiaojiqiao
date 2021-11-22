@@ -1,6 +1,5 @@
 $schema: Slideshow
 
-
 幻灯片:
   标题: 金牌店长小技巧
   
@@ -13,7 +12,7 @@ $schema: Slideshow
       - 布局:
             可视宽度: 小
       - 文本:
-          内容: 扮演好每一个角色
+          内容: 沟通不是命令和商量
           尺寸: 7 # 范围1~7
           字宽: 7 # 范围1~7
           对齐: 居中 # 居左 居中 居右
@@ -29,10 +28,11 @@ $schema: Slideshow
       - 文本:
           内容: 
             
-            金牌店长在带教时，需要经历专家，典范，导师和教练四个角色，学会戴这四种帽子，扮演不同的角色，履行不同的职责！
-            
-            
-        
+            让员工”听话“是怎么样把想法传递给员工，让员工愿意去做事。
+
+
+          
+            硬话软说是最重要的，命令往往会让人不适，起到反作用。而商量也会给他们可以逃避任务的错觉！
 
 
 
@@ -45,7 +45,7 @@ $schema: Slideshow
         
       - 换行:  
       - 图片:
-          路径: https://static.cleword.cn/uploads/3ad89a35/vH9RY9qWdW2YPkyiEekfk.webp.png
+          路径: https://static.cleword.cn/uploads/162cc699/UDFw5tGBCx7N3YDu098u5.webp.png
           尺寸: 4 # 范围1~7
           对齐: 居中        
       
