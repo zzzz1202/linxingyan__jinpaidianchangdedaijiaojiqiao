@@ -280,9 +280,8 @@ $schema: Dialog
             **心态、言传身教、流程简单**
           - 正确的做法是选项B！
     
-    - 图片:
-        地址: https://static.cleword.cn/uploads/3ad89a35/GJ_Q4x4HaKsEXvWRlUypM.webp.jpg
-    #
+   
+  
     - 发言:
         谁: 李泉老师
         说:
@@ -327,8 +326,16 @@ $schema: Dialog
     - 发言:
         谁: 李泉老师
         说:
-          - 做好训练不是一件简单的事，要多思多想多实践。
-  
+          - 做好训练不是一件简单的事，要多思多想多实践，也帮大家总结好啦~
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/3ad89a35/-KUWbMJ9VOTHZSFwiIUnm.webp.jpg
+
+
+
+    - 发言:
+        谁: 李泉老师
+        说:    
           - 学的如何，做道题测试下：
     - 问卷:
         类型: 多选
