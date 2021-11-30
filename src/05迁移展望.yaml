@@ -56,6 +56,6 @@ $schema: Slideshow
       
       - 图片:
           路径: https://static.cleword.cn/uploads/3ad89a35/KM8FeZfC_VBMX5TJiW_48.webp.png
-          尺寸: 4 # 范围1~7
+          尺寸: 3 # 范围1~7
           对齐: 居中
           
